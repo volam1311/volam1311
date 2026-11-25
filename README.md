@@ -11,7 +11,7 @@ Visit my personal website: [Website](https://volam.dev/)
  
 Bachelor of Information Technology (major in Computer Science, Data Science)                                                                               
 
-- GPA: 6.917/7.0
+- GPA: 6.938/7.0
 
 # 💻 Tech Stack
 
