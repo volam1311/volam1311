@@ -3,7 +3,7 @@ I'm currently studying Computer Science and Data Science at QUT. I'm passionate 
 
 Feel free to connect, collaborate, or just share your interests—let’s learn and grow together! 🚀
 
-Visit my personal website: [Website](https://volam.dev/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-volam.dev-0078D4?style=for-the-badge&logo=aboutdotme&logoColor=white)](https://volam.dev/)
 
 # Education:
 
