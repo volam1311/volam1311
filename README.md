@@ -1,7 +1,11 @@
 # 💫 About Me:
 I'm currently studying Computer Science and Data Science at QUT focusing on AI and Data engineering.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-volam.dev-0078D4?style=for-the-badge&logo=aboutdotme&logoColor=white)](https://volam.dev/)
+<p align="center">
+  <a href="https://volam.dev/">
+    <img src="https://img.shields.io/badge/Portfolio-volam.dev-0078D4?style=for-the-badge&logo=aboutdotme&logoColor=white" />
+  </a>
+</p>
 
 # 💻 Tech Stack
 
