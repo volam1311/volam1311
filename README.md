@@ -1,17 +1,7 @@
 # 💫 About Me:
-I'm currently studying Computer Science and Data Science at QUT. I'm passionate about exploring the world of Artificial Intelligence, Data Science, and Software Engineering. I enjoy building meaningful projects, learning new technologies, and solving real-world problems with code.
-
-Feel free to connect, collaborate, or just share your interests—let’s learn and grow together! 🚀
+I'm currently studying Computer Science and Data Science at QUT focusing on AI and Data engineering.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-volam.dev-0078D4?style=for-the-badge&logo=aboutdotme&logoColor=white)](https://volam.dev/)
-
-# Education:
-
-### Queensland University of Technology:
- 
-Bachelor of Information Technology (major in Computer Science, Data Science)                                                                               
-
-- GPA: 6.938/7.0
 
 # 💻 Tech Stack
 
@@ -58,9 +48,6 @@ Bachelor of Information Technology (major in Computer Science, Data Science)
   <img src="https://img.shields.io/badge/LaTeX-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white" />
  <img src="https://img.shields.io/badge/Salesforce-1796c5?style=for-the-badge&logo=salesforce&logoColor=white" alt="Salesforce" />
 </p>
-
-## 🧮 Mathematics:
-<p align="center"> <img src="https://img.shields.io/badge/Calculus_I-1f6feb?style=for-the-badge&logo=mathworks&logoColor=white" /> <img src="https://img.shields.io/badge/Calculus_II-1f6feb?style=for-the-badge&logo=mathworks&logoColor=white" /> <img src="https://img.shields.io/badge/Linear_Algebra-6f42c1?style=for-the-badge&logo=mathworks&logoColor=white" /> <img src="https://img.shields.io/badge/Probability-198754?style=for-the-badge&logo=databricks&logoColor=white" /> <img src="https://img.shields.io/badge/Statistics-198754?style=for-the-badge&logo=databricks&logoColor=white" /> </p>
 
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
